@@ -13,7 +13,7 @@
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="logo" viewBox="80 725 615 440"><circle cx="211" cy="877" r="61"/><circle cx="388" cy="808" r="77"/><circle cx="565" cy="877" r="61"/><path d="M85 1125C85 1030 160 955 258 960C300 912 345 900 388 900C431 900 476 912 518 960C615 955 690 1030 690 1125V1130Q690 1157 662 1157H598Q580 1157 578 1140C573 1110 565 1092 549 1075C540 1105 515 1130 483 1143C480 1095 445 1017 388 1017C330 1017 292 1095 288 1142C255 1130 234 1105 226 1075C210 1092 200 1110 196 1140Q194 1155 178 1155H113Q85 1155 85 1125Z"/></symbol>
+    <symbol id="logo" viewBox="80 725 615 440"><circle cx="388" cy="808" r="77" fill="#FFB51B"/><circle cx="211" cy="877" r="61"/><circle cx="565" cy="877" r="61"/><path d="M85 1125C85 1030 160 955 258 960C300 912 345 900 388 900C431 900 476 912 518 960C615 955 690 1030 690 1125V1130Q690 1157 662 1157H598Q580 1157 578 1140C573 1110 565 1092 549 1075C540 1105 515 1130 483 1143C480 1095 445 1017 388 1017C330 1017 292 1095 288 1142C255 1130 234 1105 226 1075C210 1092 200 1110 196 1140Q194 1155 178 1155H113Q85 1155 85 1125Z"/></symbol>
     <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z" fill="#fff"/><path d="M10 20a2 2 0 0 0 4 0" stroke="#fff" stroke-width="2" fill="none"/></symbol>
   </svg>
 
@@ -21,7 +21,7 @@
   <header class="nav" id="top">
     <a class="brand" href="#top" aria-label="Interlock Community, inicio">
       <svg class="brand-mark"><use href="#logo"/></svg>
-      <span>Interlock</span>
+      <span class="brand-type"><span class="brand-name">Interlock</span><span class="brand-sub">Community</span></span>
     </a>
     <nav class="nav-links" aria-label="Principal">
       <a href="#top" class="active">Inicio</a>
@@ -30,7 +30,7 @@
       <a href="#proceso">Proceso</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-purple nav-cta" href="#asesoria">Contáctanos</a>
+    <a class="btn btn-blue nav-cta" href="#asesoria">Contáctanos</a>
     <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
   </header>
 
@@ -40,14 +40,13 @@
       <div class="badge reveal"><span class="badge-ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12h8M8 8h8M8 16h5"/></svg></span><span class="badge-line"></span><span class="badge-text">Bienvenido a Interlock Community</span></div>
       <h1 class="reveal">Marketing digital que <span class="type"><span class="type-word">conecta</span><span class="caret"></span></span></h1>
       <p class="hero-sub reveal">Entendemos tu negocio, diseñamos el plan que necesita y coordinamos al talento que lo ejecuta. Todo con una sola persona de contacto.</p>
-      <a class="btn btn-orange reveal" href="#asesoria">Agenda tu asesoría <span class="btn-arrow">›</span></a>
+      <a class="btn btn-amber reveal" href="#asesoria">Agenda tu asesoría <span class="btn-arrow">›</span></a>
 
       <div class="stage">
-        <!-- figura central: el logo como protagonista -->
+        <!-- figura central: portada -->
         <div class="figure" aria-hidden="true">
           <div class="figure-glow"></div>
-          <svg class="figure-logo"><use href="#logo"/></svg>
-          <div class="figure-laptop"><span></span></div>
+          <img class="figure-photo" src="assets/portada-2.png" alt="" />
         </div>
 
         <!-- Tarjeta diagnóstico -->
@@ -205,7 +204,7 @@
           <p>En la asesoría inicial hablamos de tus experiencias anteriores con marketing digital, tu temporada, la etapa de tu negocio, tus objetivos y tus expectativas.</p>
         </div>
         <!-- TODO: reemplazar href por el WhatsApp o correo real -->
-        <a class="btn btn-orange" href="#asesoria">Agenda tu asesoría <span class="btn-arrow">›</span></a>
+        <a class="btn btn-amber" href="#asesoria">Agenda tu asesoría <span class="btn-arrow">›</span></a>
       </div>
     </section>
 
@@ -222,7 +221,7 @@
   </main>
 
   <footer class="footer">
-    <a class="brand" href="#top" aria-label="Interlock Community, inicio"><svg class="brand-mark"><use href="#logo"/></svg><span>Interlock</span></a>
+    <a class="brand" href="#top" aria-label="Interlock Community, inicio"><svg class="brand-mark"><use href="#logo"/></svg><span class="brand-type"><span class="brand-name">Interlock</span><span class="brand-sub">Community</span></span></a>
     <nav aria-label="Pie de página"><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#faq">FAQ</a></nav>
     <p>© <span id="year"></span> Interlock Community</p>
   </footer>
