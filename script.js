@@ -126,7 +126,9 @@ if (!calm) {
   }, 0.3);
 }
 
-const REVIEWS = T.reviews;
+// Solo se muestran reseñas con estrellas; sin ninguna, la sección y su enlace quedan ocultos
+const REVIEWS = T.reviews.filter(r => r.stars > 0);
+if (REVIEWS.length) $$('#reviews, [href="#reviews"]').forEach(el => { el.hidden = false; });
 const star = on => `<svg viewBox="0 0 24 24"${on ? ' class="on"' : ''}><path d="M12 2.8l2.8 5.9 6.4.9-4.700 4.500 1.200 6.400L12 17.400l-5.700 3.100 1.200-6.400L2.800 9.600l6.400-.9z"/></svg>`;
 $('.rvs').innerHTML = REVIEWS.map(r => `<article class="rv1"><div class="stars" role="img" aria-label="${r.stars ? r.stars + ' ' + T.stars : T.unrated}">${[1, 2, 3, 4, 5].map(n => star(n <= r.stars)).join('')}</div><blockquote>${r.text}</blockquote><footer><i aria-hidden="true">${r.name[0]}</i><span><b>${r.name}</b>${r.job}</span></footer></article>`).join('');
 $('#year').textContent = new Date().getFullYear();
