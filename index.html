@@ -1,231 +1,64 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Interlock Community</title>
-  <meta name="description" content="Asesoría de marketing digital con un solo punto de contacto y una comunidad de talento profesional en Nicaragua." />
-  <link rel="icon" href="logo-icon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="logo" viewBox="80 725 615 440"><circle cx="388" cy="808" r="77" fill="#FFB51B"/><circle cx="211" cy="877" r="61"/><circle cx="565" cy="877" r="61"/><path d="M85 1125C85 1030 160 955 258 960C300 912 345 900 388 900C431 900 476 912 518 960C615 955 690 1030 690 1125V1130Q690 1157 662 1157H598Q580 1157 578 1140C573 1110 565 1092 549 1075C540 1105 515 1130 483 1143C480 1095 445 1017 388 1017C330 1017 292 1095 288 1142C255 1130 234 1105 226 1075C210 1092 200 1110 196 1140Q194 1155 178 1155H113Q85 1155 85 1125Z"/></symbol>
-    <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z" fill="#fff"/><path d="M10 20a2 2 0 0 0 4 0" stroke="#fff" stroke-width="2" fill="none"/></symbol>
-  </svg>
-
-  <!-- NAV -->
-  <header class="nav" id="top">
-    <a class="brand" href="#top" aria-label="Interlock Community, inicio">
-      <svg class="brand-mark"><use href="#logo"/></svg>
-      <span class="brand-type"><span class="brand-name">Interlock</span><span class="brand-sub">Community</span></span>
-    </a>
-    <nav class="nav-links" aria-label="Principal">
-      <a href="#top" class="active">Inicio</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#proceso">Proceso</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn btn-blue nav-cta" href="#asesoria">Contáctanos</a>
-    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
-  </header>
-
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="badge reveal"><span class="badge-ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12h8M8 8h8M8 16h5"/></svg></span><span class="badge-line"></span><span class="badge-text">Bienvenido a Interlock Community</span></div>
-      <h1 class="reveal">Marketing digital que <span class="type"><span class="type-word">conecta</span><span class="caret"></span></span></h1>
-      <p class="hero-sub reveal">Entendemos tu negocio, diseñamos el plan que necesita y coordinamos al talento que lo ejecuta. Todo con una sola persona de contacto.</p>
-      <a class="btn btn-amber reveal" href="#asesoria">Agenda tu asesoría <span class="btn-arrow">›</span></a>
-
-      <div class="stage">
-        <!-- figura central: portada -->
-        <div class="figure" aria-hidden="true">
-          <div class="figure-glow"></div>
-          <img class="figure-photo" src="assets/portada-2.png" alt="" />
-        </div>
-
-        <!-- Tarjeta diagnóstico -->
-        <div class="card-ui c-diag" aria-hidden="true">
-          <div class="win-bar"><i></i><i></i><i></i></div>
-          <div class="cu-body">
-            <p class="cu-title">Diagnóstico del negocio</p>
-            <div class="cu-profile">
-              <span class="cu-av"><svg><use href="#logo"/></svg></span>
-              <span><b>Tu negocio</b><small>@tunegocio</small></span>
-            </div>
-            <div class="cu-cols">
-              <span><small>Etapa</small><b>Creciendo</b></span>
-              <span><small>Temporada</small><b>Alta</b></span>
-              <span><small>Objetivo</small><b>Ventas</b></span>
-            </div>
-            <div class="cu-foot"><span>Plan recomendado</span><em>✓ Listo</em></div>
-          </div>
-        </div>
-
-        <!-- Tarjeta equipo -->
-        <div class="bell b1" aria-hidden="true"><svg><use href="#bell"/></svg><i></i></div>
-        <div class="card-ui c-team" aria-hidden="true">
-          <small>Equipo asignado</small>
-          <div class="team-line"><b>4</b><span class="team-avs"><i></i><i></i><i></i><i></i></span><em>1 contacto</em></div>
-        </div>
-
-        <!-- Tarjeta plan -->
-        <div class="bell b2" aria-hidden="true"><svg><use href="#bell"/></svg><i></i></div>
-        <div class="card-ui c-plan" aria-hidden="true">
-          <div class="plan-head"><b>Plan de acción</b><span class="select">Mes 1 ⌄</span></div>
-          <small class="plan-date">Semana 1 — Semana 4</small>
-          <div class="bars">
-            <span style="--h:88%"><i>D</i></span>
-            <span style="--h:70%"><i>W</i></span>
-            <span style="--h:52%"><i>R</i></span>
-            <span style="--h:76%"><i>C</i></span>
-            <span style="--h:60%"><i>P</i></span>
-            <span style="--h:46%"><i>S</i></span>
-            <span style="--h:82%"><i>E</i></span>
-          </div>
-          <div class="plan-foot"><span class="thumb">👍</span><span><b>Todo coordinado</b><small>por Interlock</small></span><em>6 pasos</em></div>
-        </div>
-
-        <!-- Plataformas -->
-        <div class="card-ui c-social" aria-hidden="true">
-          <span class="so ig"></span><span class="so fb">f</span><span class="so tt">♪</span><span class="so so-li">in</span><span class="so gg">G</span>
-        </div>
-
-        <!-- Flechas curvas -->
-        <svg class="arrow a1" viewBox="0 0 80 90" aria-hidden="true"><path d="M70 85 C 72 40, 50 10, 8 6" /><path d="M18 1 L7 6 L15 15"/></svg>
-        <svg class="arrow a2" viewBox="0 0 60 70" aria-hidden="true"><path d="M8 4 C 2 30, 20 55, 52 62" /><path d="M42 54 L53 62 L42 68"/></svg>
-      </div>
-    </section>
-
-    <!-- ESPECIALISTAS (como "trusted by") -->
-    <section class="trusted">
-      <p class="reveal">Una comunidad de <span>especialistas</span> trabajando para ti</p>
-      <div class="roles reveal">
-        <span><svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="1.4"/><circle cx="8.5" cy="7.5" r="1.4"/><path d="M12 2a10 10 0 1 0 0 20c1 0 1.5-.8 1.5-1.6 0-1-.9-1.4-.9-2.3 0-.9.7-1.6 1.6-1.6H16a6 6 0 0 0 6-6C22 6 17.5 2 12 2z"/></svg>Diseño</span>
-        <span><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>Web</span>
-        <span><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Redes</span>
-        <span><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg>Community</span>
-        <span><svg viewBox="0 0 24 24"><path d="M9 9l11 4-5 2-2 5z"/></svg>PPC</span>
-        <span><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Estrategia</span>
-      </div>
-    </section>
-
-    <!-- SERVICIOS -->
-    <section class="services" id="servicios">
-      <div class="badge center reveal"><span class="badge-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 20h8"/></svg></span><span class="badge-line"></span><span class="badge-text">Nuestros servicios</span></div>
-      <h2 class="center reveal">Soluciones que impulsan tu <span class="accent">negocio</span></h2>
-      <p class="sub center reveal">Elegimos lo que tu negocio necesita según su momento, no un paquete genérico.</p>
-
-      <div class="svc-grid">
-        <article class="svc reveal">
-          <div class="mock mock-post">
-            <div class="win-bar"><i></i><i></i><i></i></div>
-            <div class="mp-head"><span class="mp-av"></span><span class="mp-lines"><i></i><i></i></span><span class="mp-dots">•••</span></div>
-            <div class="mp-img"><span class="mp-shape s1"></span><span class="mp-shape s2"></span><span class="mp-tag">Nueva temporada</span></div>
-            <div class="mp-actions"><span class="heart">♥</span><span>●</span><span>➤</span><span class="save">▮</span></div>
-          </div>
-          <h3>Redes sociales y Community</h3>
-          <p>Administramos tus perfiles y conversamos con tu audiencia para crear comunidad y confianza.</p>
-        </article>
-
-        <article class="svc svc-feature reveal">
-          <div class="mock mock-laptop">
-            <div class="ml-screen">
-              <div class="ml-side"></div>
-              <div class="ml-main">
-                <div class="ml-row"><i></i><i></i><i></i></div>
-                <div class="ml-chart"><span style="--h:40%"></span><span style="--h:70%"></span><span style="--h:55%"></span><span style="--h:85%"></span><span style="--h:60%"></span><span style="--h:95%"></span></div>
-              </div>
-            </div>
-            <div class="ml-base"></div>
-          </div>
-          <h3>Desarrollo y mantenimiento web</h3>
-          <p>Sitios rápidos y claros que presentan tu negocio y se mantienen al día.</p>
-        </article>
-
-        <article class="svc svc-top reveal">
-          <h3>Campañas PPC</h3>
-          <p>Publicidad de pago por clic administrada para que cada inversión llegue a las personas correctas.</p>
-          <div class="mock mock-stats">
-            <div class="ms-head"><b>Campaña</b><span>7 días ⌄</span></div>
-            <div class="ms-legend"><i class="l1"></i>Alcance <i class="l2"></i>Clics</div>
-            <div class="ms-chart">
-              <span style="--a:60%;--b:80%"></span><span style="--a:75%;--b:55%"></span><span style="--a:50%;--b:70%"></span><span style="--a:85%;--b:62%"></span><span style="--a:65%;--b:90%"></span><span style="--a:95%;--b:72%"></span><span style="--a:70%;--b:84%"></span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="svc-mini">
-        <div class="mini reveal"><span class="mini-ico"><svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="1.4"/><circle cx="8.5" cy="7.5" r="1.4"/><path d="M12 2a10 10 0 1 0 0 20c1 0 1.5-.8 1.5-1.6 0-1-.9-1.4-.9-2.3 0-.9.7-1.6 1.6-1.6H16a6 6 0 0 0 6-6C22 6 17.5 2 12 2z"/></svg></span><div><b>Diseño gráfico</b><p>Identidad y piezas visuales para tu marca.</p></div></div>
-        <div class="mini reveal"><span class="mini-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Asesoría continua</b><p>Supervisión de cada servicio contratado.</p></div></div>
-        <div class="mini reveal"><span class="mini-ico"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><div><b>Y mucho más</b><p>Otros servicios de marketing digital.</p></div></div>
-      </div>
-    </section>
-
-    <!-- NOSOTROS (como "Our history") -->
-    <section class="about" id="nosotros">
-      <div class="badge reveal"><span class="badge-ico"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 17h4"/></svg></span><span class="badge-line"></span><span class="badge-text">Nuestra historia</span></div>
-      <div class="about-body">
-        <h2 class="reveal">Libera el potencial de tu <span class="accent">negocio</span></h2>
-        <p class="reveal">Interlock Community nace para asesorar a dueños de negocios y ayudarlos a identificar lo que realmente necesitan en marketing digital. El nombre lo dice: contamos con una comunidad de talento en Nicaragua — diseñadores gráficos, desarrolladores web, community managers y otros especialistas — que nos permite ofrecer trabajo de alta calidad a valores de inversión más competitivos.</p>
-        <div class="about-points">
-          <div class="reveal"><b>01</b><span>Una sola persona de contacto</span></div>
-          <div class="reveal"><b>02</b><span>Planes adaptados a cada negocio</span></div>
-          <div class="reveal"><b>03</b><span>Talento especializado en Nicaragua</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESO -->
-    <section class="process" id="proceso">
-      <div class="badge center reveal"><span class="badge-ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span><span class="badge-line"></span><span class="badge-text">Cómo trabajamos</span></div>
-      <h2 class="center reveal">Seis pasos, un solo <span class="accent">contacto</span></h2>
-      <div class="steps">
-        <div class="step reveal"><span>01</span><h3>Contacto inicial</h3><p>Conversamos para conocer tu negocio y tus necesidades.</p></div>
-        <div class="step reveal"><span>02</span><h3>Análisis y asesoría</h3><p>Evaluamos toda la información recopilada.</p></div>
-        <div class="step reveal"><span>03</span><h3>Propuesta</h3><p>Te presentamos un plan de trabajo adaptado a ti.</p></div>
-        <div class="step reveal"><span>04</span><h3>Organización interna</h3><p>Seleccionamos a los profesionales adecuados.</p></div>
-        <div class="step reveal"><span>05</span><h3>Desarrollo</h3><p>El equipo realiza el trabajo y nos entrega los resultados.</p></div>
-        <div class="step reveal"><span>06</span><h3>Entrega</h3><p>Revisamos todo y te lo entregamos listo.</p></div>
-      </div>
-    </section>
-
-    <!-- ASESORÍA -->
-    <section class="cta" id="asesoria">
-      <div class="cta-inner reveal">
-        <div>
-          <h2>Empecemos por conocer tu negocio</h2>
-          <p>En la asesoría inicial hablamos de tus experiencias anteriores con marketing digital, tu temporada, la etapa de tu negocio, tus objetivos y tus expectativas.</p>
-        </div>
-        <!-- TODO: reemplazar href por el WhatsApp o correo real -->
-        <a class="btn btn-amber" href="#asesoria">Agenda tu asesoría <span class="btn-arrow">›</span></a>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="faq" id="faq">
-      <h2 class="center reveal">Preguntas <span class="accent">frecuentes</span></h2>
-      <div class="faq-list">
-        <details class="reveal"><summary>¿Con quién hablo durante el proyecto?</summary><p>Siempre con la misma persona. Interlock Community es tu único punto de contacto: te asesora, te presenta la propuesta y supervisa la ejecución.</p></details>
-        <details class="reveal"><summary>¿Qué pasa en la asesoría inicial?</summary><p>Conversamos sobre tus experiencias anteriores, la temporada de tu negocio, su antigüedad, tus objetivos y tus expectativas. Con eso preparamos el plan de acción más conveniente.</p></details>
-        <details class="reveal"><summary>¿Mi negocio está empezando, sirve para mí?</summary><p>Sí. Tomamos en cuenta si estás comenzando o si ya tienes trayectoria, y adaptamos la propuesta a esa etapa.</p></details>
-        <details class="reveal"><summary>¿Quién hace el trabajo?</summary><p>Una comunidad de profesionales especializados en Nicaragua. Elegimos a los adecuados para tu proyecto y revisamos todo antes de entregártelo.</p></details>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a class="brand" href="#top" aria-label="Interlock Community, inicio"><svg class="brand-mark"><use href="#logo"/></svg><span class="brand-type"><span class="brand-name">Interlock</span><span class="brand-sub">Community</span></span></a>
-    <nav aria-label="Pie de página"><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#faq">FAQ</a></nav>
-    <p>© <span id="year"></span> Interlock Community</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interlock Community: who answers while you work?</title><meta name="description" content="AI assistant, marketing and websites for Latino contractors in the United States."><meta name="theme-color" content="#f5f8fd"><link rel="canonical" href="https://interlockcommunity.com/"><link rel="alternate" hreflang="en" href="https://interlockcommunity.com/"><link rel="alternate" hreflang="es" href="https://interlockcommunity.com/es/"><link rel="alternate" hreflang="x-default" href="https://interlockcommunity.com/"><link rel="icon" href="logo-icon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script>document.documentElement.classList.add('js')</script></head><body>
+<a class="skip" href="#contenido">Skip to content</a><svg width="0" height="0" style="position:absolute"><symbol id="logo" viewBox="80 725 615 440"><circle cx="388" cy="808" r="77" fill="#FFB51B"/><g fill="#2375FF"><circle cx="211" cy="877" r="61"/><circle cx="565" cy="877" r="61"/><path d="M85 1125C85 1030 160 955 258 960C300 912 345 900 388 900C431 900 476 912 518 960C615 955 690 1030 690 1125V1130Q690 1157 662 1157H598Q580 1157 578 1140C573 1110 565 1092 549 1075C540 1105 515 1130 483 1143C480 1095 445 1017 388 1017C330 1017 292 1095 288 1142C255 1130 234 1105 226 1075C210 1092 200 1110 196 1140Q194 1155 178 1155H113Q85 1155 85 1125Z"/></g></symbol><symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z" fill="#fff"/><path d="M10 20a2 2 0 0 0 4 0" stroke="#fff" stroke-width="2" fill="none"/></symbol></svg>
+<header class="nav"><a class="brand" href="#inicio" translate="no"><svg aria-hidden="true"><use href="#logo"/></svg>Interlock Community</a><nav id="menu" aria-label="Main"><a href="#contratistas">Contractors</a><a href="#servicios">Services</a><a href="#reels">Reels</a><a href="#nosotros">About</a><a href="#preguntas">FAQ</a></nav><div class="lang" role="group" aria-label="Language"><a href="index.html" aria-current="true" lang="en" hreflang="en" aria-label="English">EN</a><a href="es/index.html" lang="es" hreflang="es" aria-label="Español">ES</a></div><a class="tel" href="tel:+17862337343" aria-label="Call +1 786 233 7343"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500h3.500l1.700 4.500-2.200 1.700a12 12 0 0 0 6.300 6.300l1.700-2.200 4.500 1.700V19a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.700a2 2 0 0 1 2-2.200z"/></svg></a><a class="btn dk" href="#asesoria">Request a consultation</a><button class="tog" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></header>
+<main id="contenido">
+<section class="hero" id="inicio"><h1><span class="sr">Who answers while you work?</span><span aria-hidden="true"><span class="ln">Who answers</span><span class="ln">while you <span class="type"><span id="word">work</span>?</span><span class="caret"></span></span></span></h1>
+<p class="hl">While you work, your AI agent takes care of your clients: it asks what they need, records their information and books the visit on your calendar.</p>
+<a class="btn" href="#asesoria">Request a consultation</a>
+<button type="button" class="pz" aria-pressed="false">Pause animation</button><div class="stage" aria-hidden="true"><div class="glow"></div><img class="man" src="assets/hombre-laptop.png" width="581" height="641" alt="" fetchpriority="high">
+<div class="cd c-req" data-d="14"><div class="win"><i></i><i></i><i></i></div><div class="in1"><p class="ct">New request</p><div class="cl"><span class="av"><svg><use href="#logo"/></svg></span><span><b>New client</b><small>Just now</small></span></div><dl><dt>Job</dt><dd id="job">Painting</dd><dt>Contact</dt><dd>By message</dd></dl><div class="ft"><span>Your assistant</span><em>Details ready</em></div></div></div>
+<div class="bell b1" data-d="26"><svg><use href="#bell"/></svg><i></i></div>
+<div class="cd c-est" data-d="20"><small>Open estimates</small><div><b>3</b><em>1 to call</em></div></div>
+<div class="cd c-week" data-d="18"><p class="ct">Visits this week</p><div class="bars"><span><b style="height:62%"></b><i>M</i></span><span><b style="height:84%"></b><i>T</i></span><span><b style="height:48%"></b><i>W</i></span><span><b style="height:92%"></b><i>T</i></span><span><b style="height:70%"></b><i>F</i></span><span><b style="height:36%"></b><i>S</i></span></div><div class="ft"><span>Thursday, 10:00</span><em>Confirmed</em></div></div>
+<div class="bell b2" data-d="28"><svg><use href="#bell"/></svg><i></i></div>
+<div class="cd c-soc" data-d="24"><span class="ig"></span><span class="fb">f</span><span class="li">in</span><span class="gg">G</span></div>
+<svg class="ar a1" viewBox="0 0 80 90"><path pathLength="1" d="M70 85 C 72 40, 50 10, 8 6"/><path d="M18 1 L7 6 L15 15"/></svg><svg class="ar a2" viewBox="0 0 60 70"><path pathLength="1" d="M8 4 C 2 30, 20 55, 52 62"/><path d="M42 54 L53 62 L42 68"/></svg></div></section>
+<div class="strip" aria-hidden="true"><div><span>Roofing</span><span>Siding</span><span>Gutters</span><span>Fencing</span><span>Painting</span><span>Drywall</span><span>Flooring</span><span>Tile</span><span>Electrical</span><span>Plumbing</span><span>Heating and cooling</span><span>General construction</span><span>Remodeling</span><span>Additions</span><span>Concrete</span><span>Decks</span><span>Paving</span><span>Landscaping</span><span>Pools</span></div></div>
+<section class="trades" id="contratistas"><div class="th"><h2>For every type of contractor</h2><p>Tap a part of the house to see the trades your assistant covers and what a client might write.</p></div>
+<div class="hw"><div class="house"><svg viewBox="0 0 900 600" aria-hidden="true">
+<rect x="0" y="480" width="900" height="120" rx="18" fill="#091d39"/>
+<g class="z" data-z="5"><rect class="b" x="160" y="480" width="502" height="24"/><path class="k" d="M88 424L52 362 22 404"/><path class="b" d="M8 398l30 8-6 28-28-4z"/><path class="b" d="M66 450v-46h42l16 24v22z"/><path class="a" d="M78 414h24l10 16H78z"/><rect class="d" x="44" y="450" width="96" height="30" rx="15"/><circle class="a" cx="60" cy="465" r="6"/><circle class="a" cx="124" cy="465" r="6"/></g>
+<g class="z" data-z="4"><path class="d" d="M806 380h12v100h-12z"/><circle class="b" cx="812" cy="352" r="46"/><circle class="b" cx="846" cy="384" r="28"/><path class="a" d="M744 480v-56l9-10 9 10v56zM768 480v-56l9-10 9 10v56zM792 480v-56l9-10 9 10v56zM816 480v-56l9-10 9 10v56zM840 480v-56l9-10 9 10v56zM864 480v-56l9-10 9 10v56z"/><path class="n" d="M738 438h150M738 462h150"/><path class="b" d="M712 480h168v30q0 24-24 24H736q-24 0-24-24z"/><path class="n" d="M730 500q12-9 24 0t24 0 24 0 24 0 24 0"/></g>
+<g class="z" data-z="2"><rect class="a" x="170" y="226" width="250" height="254"/><path class="b" d="M172 228h112v122H172z"/><path class="n" d="M170 351h250"/><path class="d" d="M284 270h34v12h-34z"/><path class="n" d="M318 276h16v26h-22v26"/><path class="b" d="M188 368h52v36h-52zM240 368h52v36h-52zM188 428h156v52H188z"/><path class="n" d="M240 428v52M292 428v52M206 440h14M258 440h14M310 440h14M214 396v-8M266 396v-8"/><path class="n" d="M170 472h18M344 472h76"/></g>
+<g class="z" data-z="1"><rect class="a" x="420" y="226" width="232" height="254"/><path class="n l" d="M420 250h232M420 274h232M420 298h232M420 322h232M420 346h232M420 370h232M420 394h232M420 418h232"/><path class="b" d="M444 252h72v66h-72zM556 252h72v66h-72z"/><path class="n" d="M480 252v66M444 285h72M592 252v66M556 285h72"/><path class="b" d="M420 436h232v44H420z"/><path class="n l" d="M420 458h232M450 436v22M490 436v22M590 436v22M630 436v22M470 458v22M610 458v22"/><path class="d" d="M504 384h64v96h-64z"/><circle class="a" cx="556" cy="434" r="4"/></g>
+<g class="z" data-z="3"><path class="n" d="M352 226v22"/><circle class="b" cx="352" cy="262" r="14"/><path class="k" d="M400 366v178H214"/><path class="k" d="M400 392h-34v14"/><rect class="b" x="600" y="352" width="26" height="36" rx="4"/><rect class="a" x="670" y="420" width="60" height="60" rx="6"/><circle class="b" cx="700" cy="450" r="20"/><path class="n" d="M700 432v36M682 450h36"/></g>
+<g class="z" data-z="0"><path class="b" d="M272 64h42v66h-42z"/><path class="a" d="M136 220L226 96h370l90 124z"/><path class="n l" d="M204 126h414M182 157h458M159 188h504M260 96l-18 30M330 96l-14 30M224 126l-18 31M300 126l-12 31M206 157l-20 31M282 157l-12 31M350 157l-8 31"/><path class="d" d="M424 116h136l48 72H440z"/><path class="n s" d="M469 116l25 72M514 116l37 72M432 152h152"/><rect class="b" x="126" y="216" width="570" height="15" rx="7"/></g>
+</svg>
+<button type="button" class="pin" data-z="0" style="--x:41%;--y:25%">Roof</button><button type="button" class="pin" data-z="1" style="--x:59.5%;--y:58%">Exterior</button><button type="button" class="pin" data-z="2" style="--x:35%;--y:54%">Interior</button><button type="button" class="pin" data-z="3" style="--x:34%;--y:92%">Systems</button><button type="button" class="pin" data-z="4" style="--x:89%;--y:45%">Yard</button><button type="button" class="pin" data-z="5" style="--x:13.5%;--y:41%">Construction</button></div>
+<div class="zp"><h3 id="zn">Roof</h3><ul id="zl"></ul></div></div><p class="tx">Don’t see your trade? <a href="#asesoria">Tell us what you do</a>.</p></section>
+<section class="value" id="valor"><h2>What you gain with us</h2><div class="stack">
+<article class="vc v1"><div><h3>You answer even while you work</h3><p>Your agent replies, asks the right questions and leaves the visit booked.</p></div><div class="vis ibx" aria-hidden="true"><div><b>9:14 AM</b><p>How much to paint a living room?</p><em>Answered</em></div><div><b>11:32 AM</b><p>My roof has a leak.</p><em>Answered</em></div><div><b>2:05 PM</b><p>Do you work on Saturdays?</p><em>Answered</em></div></div></article>
+<article class="vc v2"><div><h3>More time for your trade</h3><p>Spend more time on what you do best while we help you strengthen and modernize your business.</p></div><div class="vis ph"><img loading="lazy" src="https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4ODI3MjktaW1hZ2Uta3d5bzcyOW4uanBn.jpg" width="1024" height="681" alt="Tool belt on a roof under construction"></div></article>
+<article class="vc v3"><div><h3>Expert talent at a competitive price</h3><p>A community of Nicaraguan professionals specialized in artificial intelligence, automation and digital marketing.</p></div><div class="vis tm" aria-hidden="true"><span>AI agents</span><span>Websites</span><span>Digital marketing</span><span>Graphic design</span></div></article>
+<article class="vc v4"><div><h3>Keep the tools you use</h3><p>First we review your email, calendar and spreadsheets. Then we explain what we can connect.</p></div><div class="vis cn" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="none"><path pathLength="1" d="M60 50 C220 50 200 150 350 150"/><path pathLength="1" d="M60 150 H350"/><path pathLength="1" d="M60 250 C220 250 200 150 350 150"/></svg><span>Email</span><span>Calendar</span><span>Spreadsheets</span><em><svg><use href="#logo"/></svg></em></div></article></div></section>
+<section class="night"><img class="nbg" loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Carpenter_working_in_garage.jpg/1920px-Carpenter_working_in_garage.jpg" width="1920" height="1440" alt=""><div class="txt"><h2>An inquiry at nine at night</h2><p>Someone wants their house painted and writes after you’ve closed. Your AI agent asks every question, offers the available times and books the visit. You just find it on your calendar.</p>
+<div class="sum"><h3>Booking in progress</h3><dl><dt>Client</dt><dd data-k="name"></dd><dt>Job</dt><dd data-k="job"></dd><dt>Address</dt><dd data-k="address"></dd><dt>Visit</dt><dd data-k="date"></dd><dt>Reminder</dt><dd data-k="remind"></dd></dl></div><button type="button" class="again">Replay conversation</button></div>
+<div class="phone" data-ui role="group" aria-label="Example chat conversation"><div class="scr"><div class="sb" aria-hidden="true"><span>9:02</span><i></i><svg viewBox="0 0 48 14"><path d="M0 10h3v4H0zM5 7h3v7H5zM10 4h3v10h-3zM15 0h3v14h-3z"/><rect x="25" y="1.5" width="19" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="27.5" y="4" width="12" height="6" rx="1"/><path d="M45.500 5h2v4h-2z"/></svg></div>
+<div class="wh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg><span class="wa" aria-hidden="true"><svg><use href="#logo"/></svg></span><span class="wn"><b>Your business</b><small id="wst">online</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="6" width="13" height="12" rx="2.500"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></svg><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500h3.500l1.700 4.500-2.200 1.700a12 12 0 0 0 6.300 6.300l1.700-2.200 4.500 1.700V19a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.700a2 2 0 0 1 2-2.200z"/></svg><svg class="ic dt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.300"/><circle cx="12" cy="12" r="1.300"/><circle cx="12" cy="19" r="1.300"/></svg></div>
+<div class="wb" tabindex="0"><div class="wl2" id="wlog"></div></div>
+<div class="wf" aria-hidden="true"><div><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.500 14.500a4.500 4.500 0 0 0 7 0M9 9.500v.1M15 9.500v.1"/></svg><span id="wtx">Message</span><svg class="ic" viewBox="0 0 24 24"><path d="M20 11.500l-8 8a5 5 0 0 1-7-7l8.500-8.500a3.300 3.300 0 0 1 4.700 4.700L10 17a1.600 1.600 0 0 1-2.300-2.300l7.300-7.200"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M4 7.500h3.500L9 5h6l1.500 2.500H20a1.500 1.500 0 0 1 1.500 1.500v9a1.500 1.500 0 0 1-1.500 1.500H4A1.500 1.500 0 0 1 2.500 18V9A1.500 1.500 0 0 1 4 7.500z"/><circle cx="12" cy="13" r="3.500"/></svg></div><em id="wsend"><svg class="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><svg class="snd" viewBox="0 0 24 24"><path d="M3 20.500l18-8.500L3 3.500v6.600L15 12 3 13.900z"/></svg></em></div></div></div></section>
+<section class="visit"><div class="vh"><h2>From inquiry to visit</h2><p>With your calendar connected, clients can choose from available times. If the date changes, the system updates the appointment and schedules the reminder.</p></div>
+<div class="bk"><div class="phone p2" data-ui role="group" aria-label="Example chats with clients"><div class="scr"><div class="sb" aria-hidden="true"><span>2:15</span><i></i><svg viewBox="0 0 48 14"><path d="M0 10h3v4H0zM5 7h3v7H5zM10 4h3v10h-3zM15 0h3v14h-3z"/><rect x="25" y="1.5" width="19" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="27.5" y="4" width="12" height="6" rx="1"/><path d="M45.500 5h2v4h-2z"/></svg></div>
+<div class="wh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg><span class="wa" id="bav" aria-hidden="true">ML</span><span class="wn"><b id="bname">María López</b><small id="bst">online</small></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="6" width="13" height="12" rx="2.500"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></svg><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500h3.500l1.700 4.500-2.200 1.700a12 12 0 0 0 6.300 6.300l1.700-2.200 4.500 1.700V19a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.700a2 2 0 0 1 2-2.200z"/></svg><svg class="ic dt" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.300"/><circle cx="12" cy="12" r="1.300"/><circle cx="12" cy="19" r="1.300"/></svg></div>
+<div class="wb"><div class="wl2" id="blog"></div></div>
+<div class="wf" aria-hidden="true"><div><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.500 14.500a4.500 4.500 0 0 0 7 0M9 9.500v.1M15 9.500v.1"/></svg><span id="btx">Message</span><svg class="ic" viewBox="0 0 24 24"><path d="M20 11.500l-8 8a5 5 0 0 1-7-7l8.500-8.500a3.300 3.300 0 0 1 4.700 4.700L10 17a1.600 1.600 0 0 1-2.300-2.300l7.300-7.200"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M4 7.500h3.500L9 5h6l1.500 2.500H20a1.500 1.500 0 0 1 1.500 1.500v9a1.500 1.500 0 0 1-1.500 1.500H4A1.500 1.500 0 0 1 2.500 18V9A1.500 1.500 0 0 1 4 7.500z"/><circle cx="12" cy="13" r="3.500"/></svg></div><em id="bsend"><svg class="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><svg class="snd" viewBox="0 0 24 24"><path d="M3 20.500l18-8.500L3 3.500v6.600L15 12 3 13.900z"/></svg></em></div></div></div><div><div class="cal"></div><div class="bn"><span>Example with fictional names.</span><button type="button" class="again" id="bagain">Replay chats</button></div></div></div></section>
+<section class="serv" id="servicios"><h2>Our services</h2><div class="sg">
+<article class="sc s-ai"><div class="sv fl" aria-hidden="true"><span>New message</span><i></i><em><svg><use href="#logo"/></svg></em><i></i><span>Visit booked</span></div><h3>AI agents and automation</h3><p>They take on tasks you do by hand today and connect to the tools you already use. When your judgment is needed, they hand you the conversation.</p><ul><li>Answer messages</li><li>Book appointments</li><li>Estimate follow-up</li><li>Reminders</li></ul></article>
+<article class="sc s-web"><div class="sv" aria-hidden="true"><div class="bw"><div class="bt"><i></i><i></i><i></i></div><div class="bp"><div><b>Roofs that last</b><s></s><s></s><u>Get an estimate</u></div><img loading="lazy" src="https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg4ODI3MjktaW1hZ2Uta3d5bzcyOW4uanBn.jpg" width="1024" height="681" alt=""></div></div></div><h3>Websites</h3><p>A site that shows your work and makes it easy to contact you.</p><ul><li>Web pages</li><li>Redesign</li><li>Online stores</li><li>Booking sites</li></ul></article>
+<article class="sc s-mk"><div class="sv" aria-hidden="true"><div class="po"><img loading="lazy" src="assets/terraza.jpg" alt=""><p><b>Finished deck</b><span>Get an estimate</span></p></div><div class="nt"><b>New request</b>Came from Instagram</div></div><h3>Digital marketing</h3><p>We show your work and send interested people to a form connected to your client records.</p><ul><li>Social media</li><li>Community management</li><li>Ad campaigns</li></ul></article>
+<article class="sc s-gd"><div class="sv" aria-hidden="true"><div class="lb"><svg viewBox="80 725 615 440"><use href="#logo" x="80" y="725" width="615" height="440"/><path d="M60 705h655v480H60z"/><g><rect x="48" y="693" width="24" height="24"/><rect x="703" y="693" width="24" height="24"/><rect x="48" y="1173" width="24" height="24"/><rect x="703" y="1173" width="24" height="24"/></g></svg></div><div class="bc"><svg><use href="#logo"/></svg><b>Your business</b><span>Your trade</span></div><div class="sws"><i></i><i></i><i></i><i></i></div></div><h3>Graphic design</h3><p>A professional, consistent look in everything your clients see.</p><ul><li>Logo</li><li>Business cards</li><li>Flyers</li><li>Social media graphics</li></ul></article></div></section>
+<section class="reels" id="reels"><div class="rh"><h2>See us in action</h2><div class="rn"><button type="button" id="rp" aria-label="Previous reel"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="rx" aria-label="Next reel"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div><div class="rail" tabindex="0" role="group" aria-label="Reels carousel"></div></section>
+<section class="one"><div class="ot"><h2>One person coordinates with you</h2><p>The website, marketing and automation your business needs.</p></div><div class="lg" role="img" aria-label="The Interlock logo: your contact person at the center, connected to the specialists"><span class="l0">Your contact</span><svg viewBox="80 725 615 440"><circle class="hc" cx="388" cy="808" r="77" fill="#FFB51B"/><g fill="#2375FF"><circle class="h1" cx="211" cy="877" r="61"/><circle class="h2" cx="565" cy="877" r="61"/><path class="bd" d="M85 1125C85 1030 160 955 258 960C300 912 345 900 388 900C431 900 476 912 518 960C615 955 690 1030 690 1125V1130Q690 1157 662 1157H598Q580 1157 578 1140C573 1110 565 1092 549 1075C540 1105 515 1130 483 1143C480 1095 445 1017 388 1017C330 1017 292 1095 288 1142C255 1130 234 1105 226 1075C210 1092 200 1110 196 1140Q194 1155 178 1155H113Q85 1155 85 1125Z"/></g></svg><div class="l1"><span>Marketing and web</span><span>AI and automation</span></div></div></section>
+<section class="about" id="nosotros"><div class="ab"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Street_in_Granada%2C_Nicaragua_5.jpg/1920px-Street_in_Granada%2C_Nicaragua_5.jpg" alt=""><div><h2>Born in Nicaragua</h2><p class="big">We connect talent with opportunities to grow together.</p><p>At Interlock Community, we believe technology, innovation and professional talent should be within reach of every business, whatever its size.</p><p>We started with the purpose of connecting Latino business owners in the United States with a community of specialists in artificial intelligence, automation and digital marketing.</p><p>We understand that behind every business there is a story of effort, sacrifice and ambition. That’s why we work so owners can spend more time on what they do best while we help them strengthen and modernize their businesses.</p><p>Every project is also an opportunity to show the skill, creativity and professionalism of Nicaraguan talent.</p></div></div>
+<div class="mv"><article class="mvc mi"><svg class="mvs" viewBox="0 0 520 220" aria-hidden="true"><path class="arc" pathLength="1" d="M84 160C150 20 350 0 436 92"/><circle class="dot" r="11"/><circle cx="84" cy="160" r="26" class="n1"/><circle cx="436" cy="92" r="26" class="n2"/><text x="84" y="212" text-anchor="middle">Nicaragua</text><text x="436" y="146" text-anchor="middle">United States</text></svg><h3>Mission</h3><p><strong>To drive the growth of Latino businesses in the United States</strong> through artificial intelligence, automation and digital marketing, connecting them with a community of Nicaraguan professionals who offer talent, innovation and quality at competitive prices. We provide personal guidance to simplify their processes, make the most of their resources and turn new opportunities into results.</p></article><article class="mvc vi"><svg class="mvs" viewBox="0 0 520 220" aria-hidden="true"><g class="sun"><circle cx="270" cy="150" r="104"/></g><g class="row"><path d="M20 220v-52l38-30 38 30v52zM110 220v-74l46-36 46 36v74zM216 220v-98l54-42 54 42v98zM338 220v-74l46-36 46 36v74zM444 220v-52l32-26 32 26v52z"/><path class="wn2" d="M48 220v-28h20v28zM144 220v-36h24v36zM256 220v-46h28v46zM372 220v-36h24v36zM466 220v-28h20v28zM232 142h20v18h-20zM288 142h20v18h-20zM128 160h14v14h-14zM170 160h14v14h-14zM356 160h14v14h-14zM398 160h14v14h-14z"/></g></svg><h3>Vision</h3><p><strong>To be a leading company in the digital transformation of Latino businesses in the United States,</strong> recognized for bringing technology to small and medium-sized companies, building lasting business relationships and positioning Nicaraguan talent as a choice of excellence in the international market.</p></article></div></section>
+<section class="val"><div><h2>What drives us</h2><p class="big">Connecting talent with opportunity to create growth in both directions.</p></div><dl><dt>Innovation</dt><dd>We use technology to solve real problems.</dd><dt>Transparency</dt><dd>We build relationships based on honesty and trust.</dd><dt>Closeness</dt><dd>We understand each business and personally support its owners.</dd><dt>Excellence</dt><dd>We take care over the quality of every solution we deliver.</dd><dt>Commitment</dt><dd>We take responsibility for our clients’ goals.</dd><dt>Collaboration</dt><dd>We believe in what a community of professionals can do when working toward one goal.</dd><dt>Identity</dt><dd>We proudly promote Nicaraguan talent in international markets.</dd></dl></section>
+<section class="revs" id="reviews"><h2>What our clients say</h2><div class="rvs"></div></section>
+<section class="faq" id="preguntas"><h2>Common questions</h2><div><details open><summary>Do I have to change my tools?</summary><p>First we review your email, calendar and spreadsheets. We explain what we can connect and what alternatives exist if a tool has limits.</p></details><details><summary>What if my services change?</summary><p>We agree on who will update the information and how to check the answers. You decide when a person should step in.</p></details></div></section>
+<section class="cta" id="asesoria" data-grow><h2>Where do we start?</h2><div class="cg"><div class="cl2"><p>Tell us how your last estimate request came in. Together we’ll find the step that takes up most of your time.</p><div class="ways" id="contacto"><a href="tel:+17862337343"><span>Call us</span><b>+1&nbsp;786&nbsp;233&nbsp;7343</b></a><a href="mailto:info@interlockcommunity.com"><span>Email us</span><b translate="no">info@interlock<wbr>community.com</b></a></div></div>
+<form class="fm" id="form"><label><span>Your name</span><input name="name" autocomplete="name" required></label><label><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label><label><span>Email (optional)</span><input name="email" type="email" autocomplete="email" spellcheck="false"></label><label><span>Which service interests you?</span><select name="service"><option>AI agents and automation</option><option>Websites</option><option>Digital marketing</option><option>Graphic design</option><option selected>Not sure yet</option></select></label><fieldset><legend>How should we contact you?</legend><label><input type="radio" name="via" value="Call" checked><span>Call</span></label><label><input type="radio" name="via" value="Message"><span>Message</span></label><label><input type="radio" name="via" value="Email"><span>Email</span></label></fieldset><label class="full"><span>Tell us about your business</span><textarea name="message" rows="4" required></textarea></label><button type="submit" class="btn full">Send request</button><p class="full st" role="status"></p></form></div></section>
+</main>
+<footer class="foot"><div class="fg"><div><a class="brand" href="#inicio" translate="no"><svg aria-hidden="true"><use href="#logo"/></svg>Interlock Community</a><p class="fs">We connect talent. We automate processes. We move businesses forward.</p></div>
+<nav aria-label="Footer"><b>Explore</b><a href="#contratistas">Contractors</a><a href="#valor">What you gain</a><a href="#servicios">Services</a><a href="#reels">Reels</a></nav><nav aria-label="Company"><b>Company</b><a href="#nosotros">About</a><a href="#reviews">Reviews</a><a href="#preguntas">FAQ</a><a href="#asesoria">Consultation</a></nav>
+<address><b>Contact</b><a href="mailto:info@interlockcommunity.com">info@interlockcommunity.com</a><a href="tel:+17862337343">+1&nbsp;786&nbsp;233&nbsp;7343</a><b class="sg2">Follow us</b><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></address></div><div class="fb2"><p>© <span id="year">2026</span> Interlock Community</p><p class="cr">Photos: rawpixel (CC0). “Carpenter working in garage”, Wikimedia Commons (CC BY-SA 4.0). “Street in Granada, Nicaragua 5”, Adalberto.H.Vega (CC BY 2.0).</p></div></footer>
+<aside class="bub" aria-label="Quick contact"><!-- REDES: reemplaza estos dos enlaces por los de tus perfiles (también en el pie de página) --><a class="ig2" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><path d="M17.200 6.800v.01"/></svg></a><a class="fb3" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="f" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.600 22v-8.600h2.900l.5-3.600h-3.400V7.500c0-1 .3-1.800 1.800-1.800H17V2.500c-.3 0-1.400-.1-2.600-.1-2.700 0-4.500 1.600-4.500 4.600v2.800H7v3.600h2.900V22z"/></svg></a><a class="cb" href="tel:+17862337343" aria-label="Call +1 786 233 7343"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500h3.500l1.700 4.500-2.200 1.700a12 12 0 0 0 6.300 6.300l1.700-2.200 4.500 1.700V19a2 2 0 0 1-2.200 2A17 17 0 0 1 3 5.700a2 2 0 0 1 2-2.200z"/></svg></a></aside><script src="textos/en.js"></script><script src="script.js"></script></body></html>
