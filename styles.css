@@ -123,3 +123,4 @@ h1{font-size:clamp(38px,5.8vw,76px)}.ln{display:block;white-space:nowrap}.type{c
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-property:opacity,color,background-color!important}.js .rv,.js .lg *{transform:none!important}.js .op{clip-path:none}[data-grow]{clip-path:none!important}.pz{display:none}}
 
 .abl{background:var(--navy);display:grid;place-items:center}.abl svg{width:min(62%,340px);aspect-ratio:3/2;height:auto}
+a[href^="tel:"]{white-space:nowrap}

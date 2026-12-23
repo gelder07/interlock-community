@@ -90,5 +90,5 @@ window.T = {
   booked1: "{name}, {day} a las {hour} Recordatorio programado.",
   play: "Reproducir:",
   close: "Cerrar video",
-  form: {"subject":"Solicitud de asesoría","name":"Nombre","phone":"Teléfono","email":"Correo","service":"Servicio","via":"Prefiere","message":"Mensaje","mail":"Abrimos tu correo con la solicitud lista. Solo falta que presiones Enviar.","sending":"Enviando…","ok":"Recibimos tu solicitud. Te contactaremos pronto.","fail":"No se pudo enviar. Llámanos al +1 786 233 7343 o inténtalo de nuevo."}
+  form: {"subject":"Solicitud de asesoría","name":"Nombre","phone":"Teléfono","email":"Correo","service":"Servicio","via":"Prefiere","message":"Mensaje","mail":"Abrimos tu correo con la solicitud lista. Solo falta que presiones Enviar.","sending":"Enviando…","ok":"Recibimos tu solicitud. Te contactaremos pronto.","fail":"No se pudo enviar. Llámanos al (+1) (786) 233-7343 o inténtalo de nuevo."}
 };

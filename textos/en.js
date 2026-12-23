@@ -90,5 +90,5 @@ window.T = {
   booked1: "{name}, {day} at {hour}. Reminder scheduled.",
   play: "Play:",
   close: "Close video",
-  form: {"subject":"Consultation request","name":"Name","phone":"Phone","email":"Email","service":"Service","via":"Prefers","message":"Message","mail":"We opened your email with the request ready. Just press Send.","sending":"Sending…","ok":"We received your request. We’ll be in touch soon.","fail":"It could not be sent. Call us at +1 786 233 7343 or try again."}
+  form: {"subject":"Consultation request","name":"Name","phone":"Phone","email":"Email","service":"Service","via":"Prefers","message":"Message","mail":"We opened your email with the request ready. Just press Send.","sending":"Sending…","ok":"We received your request. We’ll be in touch soon.","fail":"It could not be sent. Call us at (+1) (786) 233-7343 or try again."}
 };
