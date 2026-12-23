@@ -49,15 +49,6 @@ tog.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
 $$('#menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); tog.focus(); } });
 
-// Pausa general de las animaciones continuas
-let paused = false;
-const pz = $('.pz');
-pz.addEventListener('click', () => {
-  paused = !paused;
-  document.documentElement.classList.toggle('paused', paused);
-  pz.setAttribute('aria-pressed', paused);
-  pz.textContent = paused ? T.resume : T.pause;
-});
 let heroOn = true;
 new IntersectionObserver(([e]) => { heroOn = e.isIntersecting; $('.hero').classList.toggle('off', !heroOn); }).observe($('.hero'));
 
@@ -70,7 +61,7 @@ new IntersectionObserver(([e]) => { heroOn = e.isIntersecting; $('.hero').classL
   // Las tarjetas empiezan a flotar cuando terminan de entrar
   $$('.cd').forEach((c, i) => { c.classList.add('float'); c.style.animationDelay = '0s'; c.style.animationDuration = 5 + i + 's'; });
   for (let n = 0; ; n = (n + 1) % list.length) {
-    while (paused || !heroOn) await wait(300);
+    while (!heroOn) await wait(300);
     const [w, j] = list[n];
     while (word.textContent.length > 1) { word.textContent = word.textContent.slice(0, -1); await wait(38); }
     await wait(120);
@@ -122,7 +113,7 @@ if (!calm) {
       pins[z].animate([{ opacity: 0, transform: 'scale(.8)' }, { opacity: 1, transform: 'none' }], { ...o, delay: 800 + i * 70, duration: 350 });
     });
     $('.hw').addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') tour = false; });
-    for (let i = 0; i < 6; i++) { await wait(3000); if (!tour) return; if (!paused) pick((zone + 1) % 6); }
+    for (let i = 0; i < 6; i++) { await wait(3000); if (!tour) return; pick((zone + 1) % 6); }
   }, 0.3);
 }
 
@@ -173,12 +164,11 @@ const enter = (el, log = $('#wlog')) => {
   log.animate([{ transform: `translateY(${shift}px)` }, { transform: 'none' }], { duration: 220, easing: OUT });
   el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160 });
 };
-const hold = async ms => { await wait(ms); while (paused) await wait(300); };
 const playChat = async () => {
   again.disabled = true; again.classList.add('wait');
   log.innerHTML = dayTag(T.today); sumTitle.textContent = sumStart; sum.classList.remove('done');
   $$('dd', sum).forEach(d => { d.textContent = ''; d.classList.remove('ok'); });
-  await hold(500);
+  await wait(500);
   for (const [who, text, time, data] of T.booking) {
     if (who === 'c') {
       field.textContent = ''; field.classList.add('on'); send.classList.add('go');
@@ -188,15 +178,15 @@ const playChat = async () => {
       field.textContent = T.message; field.classList.remove('on'); send.classList.remove('go');
       const m = makeMsg(text, true, time);
       m.classList.add('sent'); enter(m); fill(data);
-      await hold(450); m.classList.remove('sent');
+      await wait(450); m.classList.remove('sent');
     } else {
       await wait(250); state.textContent = T.typing;
       const dots = document.createElement('div');
       dots.className = 'wm wi2 ty'; dots.innerHTML = '<i></i><i></i><i></i>';
       enter(dots);
-      await hold(Math.min(1500, 600 + text.length * 9));
+      await wait(Math.min(1500, 600 + text.length * 9));
       dots.remove(); state.textContent = T.online; enter(makeMsg(text, false, time));
-      await hold(Math.min(1500, 500 + text.length * 9));
+      await wait(Math.min(1500, 500 + text.length * 9));
     }
   }
   sumTitle.textContent = T.bookingDone; sum.classList.add('done');
@@ -253,7 +243,7 @@ const playAgenda = async () => {
     let last;
     for (const [i, text] of c.chat.entries()) {
       if (i % 2 === (c.remind ? 0 : 1)) {
-        await hold(350);
+        await wait(350);
         bfield.textContent = ''; bfield.classList.add('on'); bsend.classList.add('go');
         for (let k = 3; k < text.length + 3; k += 3) { bfield.textContent = text.slice(0, k); await wait(30); }
         await wait(150);
@@ -261,15 +251,15 @@ const playAgenda = async () => {
         enter(last = bubble(text, true, minute(n)), blog);
       } else {
         bstate.textContent = T.typing;
-        await hold(900);
+        await wait(900);
         bstate.textContent = T.online;
         enter(bubble(text, false, minute(n)), blog);
       }
-      await hold(650);
+      await wait(650);
     }
     if (c.remind) {
       book(c).animate([{ transform: 'none' }, { transform: 'scale(1.08)' }, { transform: 'none' }], { duration: 500, easing: OUT });
-      await hold(1200);
+      await wait(1200);
       continue;
     }
     // La cita sale del chat y vuela a su espacio en el calendario
@@ -277,7 +267,7 @@ const playAgenda = async () => {
     const start = wide ? `translate(${a.left - b.left}px, ${a.top - b.top}px)` : 'scale(.9)';
     el.animate([{ opacity: 0, transform: start }, { opacity: 1, transform: start, offset: 0.12 }, { opacity: 1, transform: 'none' }], { duration: wide ? 850 : 400, easing: INOUT });
     rec.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: wide ? 700 : 200, fill: 'backwards' });
-    await hold(2000);
+    await wait(2000);
   }
   bagain.classList.remove('wait'); bagain.disabled = false;
 };

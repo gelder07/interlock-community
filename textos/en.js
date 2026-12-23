@@ -75,8 +75,6 @@ window.T = {
   confirmed: "Confirmed",
   reminded: "Reminder sent to {name}. Visit confirmed.",
   free: "Available",
-  pause: "Pause animation",
-  resume: "Resume animation",
   stars: "out of 5 stars",
   unrated: "No rating yet",
   message: "Message",

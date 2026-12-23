@@ -75,8 +75,6 @@ window.T = {
   confirmed: "Confirmada",
   reminded: "Recordatorio enviado a {name}. Cita confirmada.",
   free: "Disponible",
-  pause: "Pausar animación",
-  resume: "Reanudar animación",
   stars: "de 5 estrellas",
   unrated: "Sin calificación todavía",
   message: "Mensaje",
