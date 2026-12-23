@@ -413,9 +413,12 @@ rail.addEventListener('wheel', e => {
 addEventListener('resize', () => layout());
 goTo(cur);
 
+// Franja de oficios: dos copias seguidas para que el movimiento continuo no tenga corte
+$('.strip div').innerHTML += $('.strip div').innerHTML;
+
 // Movimiento ligado al scroll
 if (!calm) {
-  const strip = $('.strip div'), nbg = $('.nbg'), night = $('.night'), man = $('.man'), grow = $$('[data-grow]'), stack = $$('.vc'), ink = $('.ab .big'), lim = (n, a = 0, b = 1) => Math.max(a, Math.min(b, n));
+  const nbg = $('.nbg'), night = $('.night'), man = $('.man'), grow = $$('[data-grow]'), stack = $$('.vc'), ink = $('.ab .big'), lim = (n, a = 0, b = 1) => Math.max(a, Math.min(b, n));
   ink.classList.add('ink');
   ink.innerHTML = ink.textContent.split(' ').map(w => `<span>${w}</span>`).join(' ');
   const words = $$('span', ink);
@@ -423,9 +426,7 @@ if (!calm) {
   const draw = () => {
     busy = false;
     const vh = innerHeight, box = el => el.getBoundingClientRect();
-    const sp = lim(1 - box(strip.parentElement).top / vh, 0, 1.2), room = strip.scrollWidth - innerWidth;
     const n = box(night), g = grow.map(box), c = stack.map(box), k = box(ink);
-    strip.style.transform = `translateX(${(-sp / 1.2 * Math.min(room, 1400)).toFixed(1)}px)`;
     man.style.translate = `0 ${(lim(scrollY / vh) * 50).toFixed(1)}px`;
     nbg.style.transform = `translateY(${(lim((n.top + n.height / 2 - vh / 2) / vh, -1, 1) * -7).toFixed(2)}%)`;
     grow.forEach((el, i) => { const p = lim((g[i].top / vh - 0.25) / 0.75); el.style.clipPath = p ? `inset(0 ${(p * 7).toFixed(2)}% round ${(p * 44).toFixed(0)}px)` : 'none'; });
