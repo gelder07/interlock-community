@@ -331,21 +331,43 @@ if (!calm) {
 
 const REELS = T.reels, BASE = document.documentElement.dataset.base || '';
 const rail = $('.rail');
-rail.innerHTML = REELS.map(r => r.video
-  ? `<article class="reel"><video src="${BASE + r.video}" preload="none" playsinline></video><img src="${BASE + r.poster}" alt="" loading="lazy" style="object-position:${r.at || '50% 50%'}"><div class="rb"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></div><p class="rc">${r.title}</p><button type="button" aria-label="${T.play} ${r.title}"></button></article>`
-  : `<article class="reel soon"><svg aria-hidden="true"><use href="#logo"/></svg><p class="rc">${r.title}<small>${T.soon}</small></p></article>`).join('');
+rail.innerHTML = REELS.map(r => `<article class="reel"><img src="${BASE + r.poster}" alt="" loading="lazy" draggable="false"><div class="rb"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></div><p class="rc">${r.title}</p><button type="button" aria-label="${T.play} ${r.title}"></button></article>`).join('');
 const reels = $$('.reel');
-const stop = except => $$('video', rail).forEach(v => { if (v !== except) v.pause(); });
-reels.forEach(r => {
-  const v = $('video', r), b = $('button', r);
-  if (!v) return;
-  b.addEventListener('click', () => { goTo(reels.indexOf(r)); if (v.paused) { stop(v); v.play().catch(() => {}); } else v.pause(); });
-  const sync = () => { const on = !v.paused && !v.ended; r.classList.toggle('playing', on); b.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^\S+/, on ? T.stop : T.play)); };
-  ['play', 'pause', 'ended'].forEach(e => v.addEventListener(e, sync));
-  new IntersectionObserver(([e]) => { if (!e.isIntersecting) v.pause(); }, { threshold: 0.4 }).observe(r);
-});
+// Al reproducir, la tarjeta crece hasta el centro con la forma de su video (vertical u horizontal)
+const zoom = document.body.appendChild(document.createElement('dialog')), EASE = 'cubic-bezier(.23,1,.32,1)';
+zoom.className = 'zoom';
+zoom.innerHTML = `<video controls playsinline></video><button type="button" aria-label="${T.close}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+const film = $('video', zoom);
+let card = null, closing = false;
+const fromCard = () => {
+  const a = card.getBoundingClientRect(), z = zoom.getBoundingClientRect();
+  return { transform: `translate(${a.left + a.width / 2 - z.left - z.width / 2}px,${a.top + a.height / 2 - z.top - z.height / 2}px) scale(${Math.min(a.width / z.width, a.height / z.height)})` };
+};
+const enlarge = r => {
+  const data = REELS[reels.indexOf(r)];
+  card = r; closing = false;
+  zoom.classList.toggle('wide', !!data.wide);
+  zoom.setAttribute('aria-label', data.title);
+  film.src = BASE + data.video;
+  zoom.showModal();
+  zoom.animate(calm ? [{ opacity: 0 }, { opacity: 1 }] : [{ ...fromCard(), opacity: 0.4 }, { transform: 'none', opacity: 1 }], { duration: calm ? 150 : 420, easing: EASE });
+  r.style.visibility = 'hidden';
+  film.play().catch(() => {});
+};
+const shrink = () => {
+  if (closing || !zoom.open) return;
+  closing = true; film.pause();
+  zoom.classList.add('out');
+  zoom.animate(calm ? [{ opacity: 1 }, { opacity: 0 }] : [{ transform: 'none', opacity: 1 }, { ...fromCard(), opacity: 0.4 }], { duration: calm ? 120 : 260, easing: EASE, fill: 'forwards' })
+    .finished.then(a => { zoom.close(); a.cancel(); });
+};
+zoom.addEventListener('cancel', e => { e.preventDefault(); shrink(); });
+zoom.addEventListener('click', e => { if (e.target === zoom) shrink(); });
+$('button', zoom).addEventListener('click', shrink);
+zoom.addEventListener('close', () => { zoom.classList.remove('out'); film.removeAttribute('src'); film.load(); if (card) { card.style.visibility = ''; $('button', card).focus({ preventScroll: true }); } });
+reels.forEach((r, i) => $('button', r).addEventListener('click', () => { enlarge(r); goTo(i); }));
 // Carrusel: la posición la decide solo "cur"; no usa scroll nativo, así nada compite por moverlo
-let cur = Math.floor(reels.length / 2), dragged = false;
+let cur = Math.floor((reels.length - 1) / 2), dragged = false;
 const layout = (shift = 0) => {
   const step = reels[0].offsetWidth + 18;
   reels.forEach((r, i) => {
@@ -355,7 +377,6 @@ const layout = (shift = 0) => {
 };
 const goTo = i => {
   const next = Math.max(0, Math.min(reels.length - 1, i));
-  if (next !== cur) stop($('video', reels[next]));
   cur = next; layout();
   $('#rp').setAttribute('aria-disabled', cur === 0); $('#rx').setAttribute('aria-disabled', cur === reels.length - 1);
 };

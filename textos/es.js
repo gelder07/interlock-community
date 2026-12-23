@@ -1,10 +1,10 @@
 /* Textos animados en español. Los textos fijos están en el index.html de cada idioma.
    reviews: reemplaza los espacios por reseñas reales; "stars" va de 1 a 5.
-   reels: agrega "video" (.mp4 vertical 9:16) y "poster" con archivos de assets/reels/. Sin "video" sale como próximo. */
+   reels: "video" (.mp4) y "poster" (vertical 9:16) en assets/reels/. Agrega "wide": true si el video es horizontal. */
 window.T = {
   hero: [
     ["pintas","Pintura"],
-    ["techas","Techo"],
+    ["reparas","Techo"],
     ["construyes","Ampliación"],
     ["remodelas","Cocina"],
     ["trabajas","Pintura"]
@@ -49,11 +49,10 @@ window.T = {
     {"name":"María López","job":"Pintura de la sala","at":[1,0],"remind":true,"day":"Lunes, un día antes","chat":["Hola, María 👋 Te recordamos tu cita de mañana, martes a las 8:00 a. m., para la pintura de la sala. ¿La confirmas?","Sí, confirmo. ¡Gracias!","Perfecto ✅ Nos vemos mañana a las 8:00 a. m."]}
   ],
   reels: [
-    {"title":"Tus redes, desde un chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Tus redes, desde un chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Tus redes, desde un chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Tus redes, desde un chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Tus redes, desde un chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"}
+    {"title":"Agenda citas desde WhatsApp","video":"assets/reels/agenda-citas.mp4","poster":"assets/reels/agenda-citas.jpg","wide":true},
+    {"title":"Tu asistente virtual","video":"assets/reels/asistente-virtual.mp4","poster":"assets/reels/asistente-virtual.jpg"},
+    {"title":"Tu correo responde solo","video":"assets/reels/gestor-correo.mp4","poster":"assets/reels/gestor-correo.jpg","wide":true},
+    {"title":"Asistente para tiendas","video":"assets/reels/asistente-tiendas.mp4","poster":"assets/reels/asistente-tiendas.jpg"}
   ],
   /* Chat de las nueve: "c" cliente, "a" agente; el último dato llena la reserva */
   booking: [
@@ -89,8 +88,7 @@ window.T = {
   answered: "Respondido",
   week: "Tu semana de trabajo",
   booked1: "{name}, {day} a las {hour} Recordatorio programado.",
-  soon: "Próximo reel",
   play: "Reproducir:",
-  stop: "Pausar:",
+  close: "Cerrar video",
   form: {"subject":"Solicitud de asesoría","name":"Nombre","phone":"Teléfono","email":"Correo","service":"Servicio","via":"Prefiere","message":"Mensaje","mail":"Abrimos tu correo con la solicitud lista. Solo falta que presiones Enviar.","sending":"Enviando…","ok":"Recibimos tu solicitud. Te contactaremos pronto.","fail":"No se pudo enviar. Llámanos al +1 786 233 7343 o inténtalo de nuevo."}
 };

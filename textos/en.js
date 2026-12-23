@@ -1,10 +1,10 @@
 /* Textos animados en inglés. Los textos fijos están en el index.html de cada idioma.
    reviews: reemplaza los espacios por reseñas reales; "stars" va de 1 a 5.
-   reels: agrega "video" (.mp4 vertical 9:16) y "poster" con archivos de assets/reels/. Sin "video" sale como próximo. */
+   reels: "video" (.mp4) y "poster" (vertical 9:16) en assets/reels/. Agrega "wide": true si el video es horizontal. */
 window.T = {
   hero: [
     ["paint","Painting"],
-    ["roof","Roofing"],
+    ["repair","Roofing"],
     ["build","Addition"],
     ["remodel","Kitchen"],
     ["work","Painting"]
@@ -49,11 +49,10 @@ window.T = {
     {"name":"María López","job":"Living room painting","at":[1,0],"remind":true,"day":"Monday, the day before","chat":["Hi, María 👋 This is a reminder of your visit tomorrow, Tuesday at 8:00 AM, for the living room painting. Can you confirm?","Yes, confirmed. Thanks!","Perfect ✅ See you tomorrow at 8:00 AM."]}
   ],
   reels: [
-    {"title":"Your social media, from a chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Your social media, from a chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Your social media, from a chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Your social media, from a chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"},
-    {"title":"Your social media, from a chat","video":"assets/reels/agente-redes-vertical.mp4","poster":"assets/reels/agente-redes-vertical.png"}
+    {"title":"Book visits on WhatsApp","video":"assets/reels/agenda-citas.mp4","poster":"assets/reels/agenda-citas.jpg","wide":true},
+    {"title":"Your virtual assistant","video":"assets/reels/asistente-virtual.mp4","poster":"assets/reels/asistente-virtual.jpg"},
+    {"title":"Email that answers itself","video":"assets/reels/gestor-correo.mp4","poster":"assets/reels/gestor-correo.jpg","wide":true},
+    {"title":"Assistant for stores","video":"assets/reels/asistente-tiendas.mp4","poster":"assets/reels/asistente-tiendas.jpg"}
   ],
   /* Chat de las nueve: "c" cliente, "a" agente; el último dato llena la reserva */
   booking: [
@@ -89,8 +88,7 @@ window.T = {
   answered: "Answered",
   week: "Your work week",
   booked1: "{name}, {day} at {hour}. Reminder scheduled.",
-  soon: "Coming soon",
   play: "Play:",
-  stop: "Pause:",
+  close: "Close video",
   form: {"subject":"Consultation request","name":"Name","phone":"Phone","email":"Email","service":"Service","via":"Prefers","message":"Message","mail":"We opened your email with the request ready. Just press Send.","sending":"Sending…","ok":"We received your request. We’ll be in touch soon.","fail":"It could not be sent. Call us at +1 786 233 7343 or try again."}
 };
